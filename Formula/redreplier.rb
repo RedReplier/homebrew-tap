@@ -5,23 +5,23 @@ class Redreplier < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RedReplier/redreplier-cli/releases/download/v0.4.0/redreplier_0.4.0_darwin_arm64.tar.gz"
-      sha256 "27242ef1a43171aff8787aff393acfba43c4346d953b225c9840f798de18ccd2"
+      url "https://github.com/RedReplier/redreplier-cli/releases/download/v0.4.1/redreplier_0.4.1_darwin_arm64.tar.gz"
+      sha256 "621938aa96a01fa78872b546826f986ebe16e4a6195a5b37998ec6d95037e0c7"
     end
     on_intel do
-      url "https://github.com/RedReplier/redreplier-cli/releases/download/v0.4.0/redreplier_0.4.0_darwin_x64.tar.gz"
-      sha256 "fe3d9b2177e83d1bc07a4a966f947b85821719d4da24d2250fde94222e4082ca"
+      url "https://github.com/RedReplier/redreplier-cli/releases/download/v0.4.1/redreplier_0.4.1_darwin_x64.tar.gz"
+      sha256 "43c107adf24634c192ba1d9adf6c97b4a40fc34e72308d5aa31e4dcc9700215e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/RedReplier/redreplier-cli/releases/download/v0.4.0/redreplier_0.4.0_linux_arm64.tar.gz"
-      sha256 "7d1d3e87d49061aac17e9773b056da772d75fd6d50a9d63ca65ba04aab1a0408"
+      url "https://github.com/RedReplier/redreplier-cli/releases/download/v0.4.1/redreplier_0.4.1_linux_arm64.tar.gz"
+      sha256 "bbb2fa06f467cb0a61c8c9185d74fcaba1535207f8603fc37106b9cae22bd7d7"
     end
     on_intel do
-      url "https://github.com/RedReplier/redreplier-cli/releases/download/v0.4.0/redreplier_0.4.0_linux_x64.tar.gz"
-      sha256 "add02904f1ebb2cca383309dcfd34dab50d3f8124bdde0aa923fd7dc1e3303e2"
+      url "https://github.com/RedReplier/redreplier-cli/releases/download/v0.4.1/redreplier_0.4.1_linux_x64.tar.gz"
+      sha256 "09327d562b635585b0a466b67152ba8fd7075e7504e8a8d112943ee0c4d08784"
     end
   end
 
